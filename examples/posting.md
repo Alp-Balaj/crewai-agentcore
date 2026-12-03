@@ -1,17 +1,29 @@
-# AI Engineer, Applied LLM Team
+# AI/ML Engineer, BE Associates
 
-We are hiring an AI Engineer to build LLM-powered features for our customer support platform.
+BE Associates is seeking an AI/ML Engineer with at least two years of relevant professional experience to develop and deploy AI solutions for client projects. We are looking for a strong Python developer with practical experience in Generative AI, Large Language Models (LLMs), and Retrieval-Augmented Generation (RAG), who can turn business requirements into reliable applications.
 
 You will:
-- Build retrieval-augmented generation pipelines over our help-centre and ticket data
-- Design agent workflows with LangGraph, including human approval steps
-- Ship Python services with FastAPI and deploy them on AWS
-- Measure quality with offline evals and production feedback
+- Design, develop, and deploy AI applications using LLMs and RAG.
+- Build data ingestion, document processing, and retrieval pipelines.
+- Integrate models with APIs, databases, and existing applications.
+- Evaluate model outputs for accuracy, relevance, and reliability.
+- Improve application performance, latency, and cost.
+- Implement monitoring, testing, and safeguards for production use.
+- Work with clients and international project teams to understand requirements and explain technical decisions.
+- Maintain clear documentation and support project handovers.
 
-You have:
-- 2+ years of professional Python
-- Experience with at least one LLM API (Anthropic, OpenAI, or similar)
-- Familiarity with vector databases and embeddings
-- Comfort with Docker and a major cloud provider
-
-Nice to have: multi-agent frameworks (CrewAI, AutoGen), Amazon Bedrock / AgentCore, TypeScript.
+You bring:
+- At least 2 years of relevant professional experience in AI/ML engineering or applied AI development.
+- Strong Python programming skills and sound software engineering fundamentals.
+- Hands-on experience building LLM or RAG applications beyond tutorials.
+- Understanding of embeddings, vector databases, retrieval strategies, and prompt engineering.
+- Experience with tools such as LangChain, LangGraph, Hugging Face, or equivalent frameworks.
+- Experience developing APIs using FastAPI, Flask, or similar.
+- Familiarity with Git, automated testing, and cloud deployment.
+- Clear communication, strong problem-solving skills, and the ability to work independently and collaboratively.
+- Deploying and supporting AI applications in production.
+- Agent workflows, tool calling, and workflow orchestration.
+- Model fine-tuning using approaches such as LoRA or PEFT.
+- AWS, Azure, or Google Cloud.
+- Docker, CI/CD, SQL, and data engineering.
+- LLM evaluation, observability, and security.

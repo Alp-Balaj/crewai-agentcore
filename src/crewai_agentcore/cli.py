@@ -17,8 +17,8 @@ def main() -> None:
     p.add_argument("-o", "--out", type=Path, help="also write the report to this file")
     args = p.parse_args()
 
-    out = run(args.posting.read_text(), args.profile.read_text(), args.days)
+    out = run(args.posting.read_text(encoding="utf-8"), args.profile.read_text(encoding="utf-8"), args.days)
     report = f"# Requirements analysis\n\n{out['analysis']}\n\n# Gap analysis and plan\n\n{out['plan']}\n"
     print(report)
     if args.out:
-        args.out.write_text(report)
+        args.out.write_text(report, encoding="utf-8")
